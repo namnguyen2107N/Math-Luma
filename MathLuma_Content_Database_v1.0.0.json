@@ -1,0 +1,1513 @@
+{
+  "meta": {
+    "project": "MathLuma",
+    "content_version": "1.0.0",
+    "schema_version": 1,
+    "last_updated": "2026-12-07",
+    "status": "implementation_draft",
+    "locale_primary": "en",
+    "locale_support": "vi",
+    "grade_level": 5,
+    "review_note": "Content has been converted from Document 04 into an implementation draft. Mathematical, English-language and instructional review must be completed before production/student use."
+  },
+  "modules": [
+    {
+      "module_code": "DISCOVER",
+      "title_en": "Discover Mathematics",
+      "title_vi": "Khám phá Toán học",
+      "description_en": "Explore mathematical ideas through visual models and interactive activities.",
+      "route": "/modules/discover",
+      "activity_codes": [
+        "D1_FRACTIONS",
+        "D2_SDT"
+      ]
+    },
+    {
+      "module_code": "SOLVE",
+      "title_en": "Solve Mathematics",
+      "title_vi": "Giải quyết vấn đề Toán học",
+      "description_en": "Solve word problems with language, interpretation and strategy support.",
+      "route": "/modules/solve",
+      "activity_codes": [
+        "S1_FRACTION_SHARING",
+        "S2_AVERAGE_SPEED"
+      ]
+    },
+    {
+      "module_code": "EXPLAIN",
+      "title_en": "Explain Mathematics",
+      "title_vi": "Diễn đạt tư duy Toán học",
+      "description_en": "Explain mathematical ideas and communicate your reasoning in English.",
+      "route": "/modules/explain",
+      "activity_codes": [
+        "E1_EXPLAIN_FRACTION",
+        "E2_EXPLAIN_SPEED"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "lesson_code": "L_FRACTIONS",
+      "title_en": "Fractions",
+      "title_vi": "Phân số",
+      "topic_code": "fractions",
+      "pathway_code": "PATH_FRACTIONS",
+      "activity_codes": [
+        "D1_FRACTIONS",
+        "S1_FRACTION_SHARING",
+        "E1_EXPLAIN_FRACTION"
+      ]
+    },
+    {
+      "lesson_code": "L_SDT",
+      "title_en": "Speed, Distance and Time",
+      "title_vi": "Vận tốc, quãng đường và thời gian",
+      "topic_code": "speed_distance_time",
+      "pathway_code": "PATH_SPEED",
+      "activity_codes": [
+        "D2_SDT",
+        "S2_AVERAGE_SPEED",
+        "E2_EXPLAIN_SPEED"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "vocabulary_id": "VOC_FRACTION",
+      "term_en": "fraction",
+      "meaning_vi": "Phân số",
+      "definition_en": "A number that represents part of a whole.",
+      "example_en": "One-half is a fraction.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_WHOLE",
+      "term_en": "whole",
+      "meaning_vi": "Toàn thể",
+      "definition_en": "The complete object or amount.",
+      "example_en": "The whole pizza is shared.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_EQUAL_PARTS",
+      "term_en": "equal parts",
+      "meaning_vi": "Các phần bằng nhau",
+      "definition_en": "Parts that have the same size.",
+      "example_en": "The shape has four equal parts.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_NUMERATOR",
+      "term_en": "numerator",
+      "meaning_vi": "Tử số",
+      "definition_en": "The top number in a fraction; it tells how many parts are selected.",
+      "example_en": "In 3/4, 3 is the numerator.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_DENOMINATOR",
+      "term_en": "denominator",
+      "meaning_vi": "Mẫu số",
+      "definition_en": "The bottom number in a fraction; it tells how many equal parts make the whole.",
+      "example_en": "In 3/4, 4 is the denominator.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_HALF",
+      "term_en": "half",
+      "meaning_vi": "Một nửa",
+      "definition_en": "One of two equal parts of a whole.",
+      "example_en": "Each child gets half of the pizza.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_SHARE",
+      "term_en": "share",
+      "meaning_vi": "Chia / chia sẻ",
+      "definition_en": "To give parts of something to people.",
+      "example_en": "Two children share one pizza.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_EQUALLY",
+      "term_en": "equally",
+      "meaning_vi": "Một cách bằng nhau",
+      "definition_en": "In a way that gives each person the same amount.",
+      "example_en": "They share the pizza equally.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_EACH",
+      "term_en": "each",
+      "meaning_vi": "Mỗi",
+      "definition_en": "Every one person or thing in a group.",
+      "example_en": "Each child gets one part.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_PART",
+      "term_en": "part",
+      "meaning_vi": "Phần",
+      "definition_en": "One piece or section of a whole.",
+      "example_en": "One part is shaded.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_SHADE",
+      "term_en": "shade",
+      "meaning_vi": "Tô màu",
+      "definition_en": "To add color to a part of a picture.",
+      "example_en": "Shade one of the four parts.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_REPRESENT",
+      "term_en": "represent",
+      "meaning_vi": "Biểu diễn",
+      "definition_en": "To show an idea or value using a symbol or picture.",
+      "example_en": "The picture represents one-half.",
+      "topic_tags": [
+        "fractions"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_SPEED",
+      "term_en": "speed",
+      "meaning_vi": "Vận tốc",
+      "definition_en": "How much distance is travelled in a unit of time.",
+      "example_en": "The car travels at 60 kilometers per hour.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_DISTANCE",
+      "term_en": "distance",
+      "meaning_vi": "Quãng đường",
+      "definition_en": "How far something travels.",
+      "example_en": "The distance is 120 kilometers.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_TIME",
+      "term_en": "time",
+      "meaning_vi": "Thời gian",
+      "definition_en": "How long an activity or journey takes.",
+      "example_en": "The journey takes two hours.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_TRAVEL",
+      "term_en": "travel",
+      "meaning_vi": "Di chuyển",
+      "definition_en": "To go from one place to another.",
+      "example_en": "The car travels 120 kilometers.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_AVERAGE_SPEED",
+      "term_en": "average speed",
+      "meaning_vi": "Vận tốc trung bình",
+      "definition_en": "The total distance divided by the total time for a journey.",
+      "example_en": "The average speed is 60 km/h.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_PER_HOUR",
+      "term_en": "per hour",
+      "meaning_vi": "Mỗi giờ",
+      "definition_en": "For each hour.",
+      "example_en": "The car travels 60 kilometers per hour.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_KILOMETER",
+      "term_en": "kilometer",
+      "meaning_vi": "Ki-lô-mét",
+      "definition_en": "A unit used to measure distance.",
+      "example_en": "The distance is 120 kilometers.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_HOUR",
+      "term_en": "hour",
+      "meaning_vi": "Giờ",
+      "definition_en": "A unit used to measure time.",
+      "example_en": "The journey takes two hours.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_DIVIDE",
+      "term_en": "divide",
+      "meaning_vi": "Chia",
+      "definition_en": "To split a number into equal groups or find how many times one number fits into another.",
+      "example_en": "Divide 120 by 2.",
+      "topic_tags": [
+        "speed_distance_time",
+        "general_mathematics"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_FORMULA",
+      "term_en": "formula",
+      "meaning_vi": "Công thức",
+      "definition_en": "A mathematical rule written using numbers or symbols.",
+      "example_en": "Use the formula: speed = distance ÷ time.",
+      "topic_tags": [
+        "speed_distance_time",
+        "general_mathematics"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_CALCULATE",
+      "term_en": "calculate",
+      "meaning_vi": "Tính toán",
+      "definition_en": "To work out an answer using mathematics.",
+      "example_en": "Calculate the average speed.",
+      "topic_tags": [
+        "speed_distance_time",
+        "general_mathematics"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_UNIT",
+      "term_en": "unit",
+      "meaning_vi": "Đơn vị đo",
+      "definition_en": "A standard used to measure something.",
+      "example_en": "Kilometers per hour is a unit of speed.",
+      "topic_tags": [
+        "speed_distance_time",
+        "general_mathematics"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft"
+    },
+    {
+      "vocabulary_id": "VOC_CAR",
+      "term_en": "car",
+      "meaning_vi": "Ô tô",
+      "definition_en": "A road vehicle with four wheels that can carry people.",
+      "example_en": "A car travels 120 kilometers.",
+      "topic_tags": [
+        "speed_distance_time"
+      ],
+      "audio_asset_id": null,
+      "review_status": "implementation_draft",
+      "note": "Supplemental entry required by S2 content; add to central glossary review."
+    }
+  ],
+  "activities": [
+    {
+      "content_id": "D1_FRACTIONS",
+      "content_version": "1.0.0",
+      "activity_code": "D1_FRACTIONS",
+      "module_code": "DISCOVER",
+      "lesson_code": "L_FRACTIONS",
+      "activity_type": "discover_fraction",
+      "title_en": "Exploring Fractions",
+      "title_vi": "Khám phá phân số",
+      "estimated_minutes": "8–12",
+      "content_status": "implementation_draft",
+      "objectives": {
+        "math": [
+          "Understand a fraction as part of a whole.",
+          "Recognize equal parts.",
+          "Identify the numerator and denominator."
+        ],
+        "language": [
+          "Understand fraction, whole, equal parts, numerator, denominator and half."
+        ]
+      },
+      "prerequisites": [
+        "Count objects.",
+        "Recognize a whole object.",
+        "Understand that parts can have the same size."
+      ],
+      "learner_content": {
+        "introduction_en": "A fraction shows part of a whole. Explore how a whole can be divided into equal parts.",
+        "introduction_vi": "Phân số biểu diễn một phần của toàn thể. Khám phá cách chia toàn thể thành các phần bằng nhau.",
+        "instruction_en": "Choose how many equal parts make the whole. Then choose how many parts to shade.",
+        "instruction_vi": "Chọn số phần bằng nhau tạo thành toàn thể, sau đó chọn số phần cần tô màu.",
+        "observation_prompt_en": "What do you notice about the shaded parts?",
+        "numerator_prompt_en": "The numerator tells how many parts are selected.",
+        "denominator_prompt_en": "The denominator tells how many equal parts make the whole.",
+        "reflection_prompt_en": "How does the picture help you understand the fraction?"
+      },
+      "interaction_spec": {
+        "model_code": "FRACTION_MODEL",
+        "initial_state": {
+          "parts_total": 2,
+          "selected_parts": 1
+        },
+        "constraints": {
+          "parts_total_min": 2,
+          "parts_total_max": 8,
+          "selected_parts_min": 1,
+          "selected_parts_max": "parts_total"
+        },
+        "allowed_actions": [
+          "SET_PARTS_TOTAL",
+          "SET_SELECTED_PARTS",
+          "RESET_MODEL"
+        ],
+        "visual_rules": [
+          "All parts have equal area.",
+          "Selected parts must be distinguishable by color and outline or pattern.",
+          "Show numerator and denominator labels."
+        ],
+        "accessibility": "Controls need accessible labels; color must not be the only indicator."
+      },
+      "vocabulary_ids": [
+        "VOC_FRACTION",
+        "VOC_WHOLE",
+        "VOC_EQUAL_PARTS",
+        "VOC_NUMERATOR",
+        "VOC_DENOMINATOR",
+        "VOC_HALF",
+        "VOC_PART",
+        "VOC_SHADE"
+      ],
+      "question_ids": [
+        "Q_D1_FR_01",
+        "Q_D1_FR_02",
+        "Q_D1_FR_03"
+      ],
+      "hint_ids": [],
+      "feedback_ids": [
+        "FB_D1_Q1_CORRECT",
+        "FB_D1_Q1_TRY_AGAIN",
+        "FB_D1_Q2_CORRECT",
+        "FB_D1_Q2_TRY_AGAIN",
+        "FB_D1_Q3_CORRECT",
+        "FB_D1_Q3_TRY_AGAIN"
+      ],
+      "evidence_map": {
+        "mathematical": [
+          "parts_total and selected_parts configuration",
+          "identification of numerator and denominator",
+          "quick-check response accuracy"
+        ],
+        "language": [
+          "vocabulary entries opened",
+          "use of relevant terms where a response is requested"
+        ],
+        "digital": [
+          "MODEL_INTERACTION",
+          "VOCABULARY_OPENED",
+          "AUDIO_PLAYED",
+          "ANSWER_SUBMITTED"
+        ]
+      },
+      "completion_rule": {
+        "minimum_model_interactions": 1,
+        "minimum_quick_checks": 1
+      }
+    },
+    {
+      "content_id": "D2_SDT",
+      "content_version": "1.0.0",
+      "activity_code": "D2_SDT",
+      "module_code": "DISCOVER",
+      "lesson_code": "L_SDT",
+      "activity_type": "discover_sdt",
+      "title_en": "Exploring Speed, Distance and Time",
+      "title_vi": "Khám phá vận tốc, quãng đường và thời gian",
+      "estimated_minutes": "8–12",
+      "content_status": "implementation_draft",
+      "objectives": {
+        "math": [
+          "Identify speed, distance and time.",
+          "Understand speed = distance ÷ time in simple situations."
+        ],
+        "language": [
+          "Understand speed, distance, time, travel, average speed, per hour, kilometer and hour."
+        ]
+      },
+      "prerequisites": [
+        "Divide whole numbers in simple cases.",
+        "Understand kilometer and hour as units."
+      ],
+      "learner_content": {
+        "introduction_en": "Speed tells us how much distance is travelled in a unit of time.",
+        "introduction_vi": "Vận tốc cho biết quãng đường đi được trong một đơn vị thời gian.",
+        "instruction_en": "Change the distance or the time. Observe what happens to the speed.",
+        "instruction_vi": "Thay đổi quãng đường hoặc thời gian. Quan sát sự thay đổi của vận tốc.",
+        "guiding_questions": [
+          {
+            "question_en": "What happens to the speed when the distance stays the same but the time increases?",
+            "expected_insight": "For the same distance, more time means lower speed."
+          },
+          {
+            "question_en": "What happens to the speed when the time stays the same but the distance increases?",
+            "expected_insight": "For the same time, more distance means higher speed."
+          }
+        ],
+        "formula_en": "Speed = Distance ÷ Time",
+        "formula_symbolic": "v = s ÷ t",
+        "reflection_prompt_en": "What does 60 kilometers per hour mean?",
+        "reflection_expected_en": "At that speed, the journey covers 60 kilometers in one hour on average."
+      },
+      "interaction_spec": {
+        "model_code": "SPEED_DISTANCE_TIME_MODEL",
+        "initial_state": {
+          "distance_km": 60,
+          "time_hours": 1
+        },
+        "constraints": {
+          "distance_min": 60,
+          "distance_max": 300,
+          "time_min": 1,
+          "time_max": 6,
+          "integer_values_only": true,
+          "distance_step": 60
+        },
+        "sample_values": [
+          {
+            "distance_km": 60,
+            "time_hours": 1,
+            "speed_kmh": 60
+          },
+          {
+            "distance_km": 120,
+            "time_hours": 2,
+            "speed_kmh": 60
+          },
+          {
+            "distance_km": 120,
+            "time_hours": 3,
+            "speed_kmh": 40
+          },
+          {
+            "distance_km": 180,
+            "time_hours": 3,
+            "speed_kmh": 60
+          }
+        ],
+        "formula": "speed_kmh = distance_km / time_hours",
+        "validation": "The MVP uses distances in 60 km increments and times from 1 to 6 hours. These controlled choices keep the speed result as a whole number for Grade 5 practice."
+      },
+      "vocabulary_ids": [
+        "VOC_SPEED",
+        "VOC_DISTANCE",
+        "VOC_TIME",
+        "VOC_TRAVEL",
+        "VOC_AVERAGE_SPEED",
+        "VOC_PER_HOUR",
+        "VOC_KILOMETER",
+        "VOC_HOUR",
+        "VOC_DIVIDE",
+        "VOC_FORMULA",
+        "VOC_UNIT"
+      ],
+      "question_ids": [
+        "Q_D2_SDT_01",
+        "Q_D2_SDT_02",
+        "Q_D2_SDT_03"
+      ],
+      "hint_ids": [],
+      "feedback_ids": [
+        "FB_D2_Q1_CORRECT",
+        "FB_D2_Q1_TRY_AGAIN",
+        "FB_D2_Q2_CORRECT",
+        "FB_D2_Q2_TRY_AGAIN",
+        "FB_D2_Q3_CORRECT",
+        "FB_D2_Q3_TRY_AGAIN"
+      ],
+      "evidence_map": {
+        "mathematical": [
+          "identifies distance, time and speed",
+          "observes speed changes when distance or time changes",
+          "quick-check accuracy"
+        ],
+        "language": [
+          "opens key vocabulary",
+          "uses speed, distance, time and per hour in context"
+        ],
+        "digital": [
+          "MODEL_INTERACTION",
+          "VOCABULARY_OPENED",
+          "AUDIO_PLAYED",
+          "ANSWER_SUBMITTED"
+        ]
+      },
+      "completion_rule": {
+        "minimum_model_interactions": 1,
+        "minimum_quick_checks": 1
+      }
+    },
+    {
+      "content_id": "S1_FRACTION_SHARING",
+      "content_version": "1.0.0",
+      "activity_code": "S1_FRACTION_SHARING",
+      "module_code": "SOLVE",
+      "lesson_code": "L_FRACTIONS",
+      "activity_type": "solve_fraction",
+      "title_en": "The Fraction Sharing Problem",
+      "title_vi": "Bài toán chia đều chiếc bánh pizza",
+      "estimated_minutes": "8–12",
+      "content_status": "implementation_draft",
+      "objectives": {
+        "math": [
+          "Divide one whole into two equal parts.",
+          "Recognize that each child receives one of two equal parts.",
+          "Represent the share as 1/2."
+        ],
+        "language": [
+          "Understand share, equally, each, fraction and half.",
+          "Understand the question pattern What fraction…?"
+        ]
+      },
+      "prerequisites": [
+        "Understand a whole and equal parts.",
+        "Read the numbers 1 and 2.",
+        "Recognize the notation 1/2."
+      ],
+      "problem": {
+        "en": "Two children share a pizza equally. What fraction of the pizza does each child receive?",
+        "vi_support": "Hai bạn nhỏ chia đều một chiếc bánh pizza. Mỗi bạn nhận được bao nhiêu phần của chiếc bánh?"
+      },
+      "learner_content": {
+        "read_en": "Read the problem. Open a word when you need help.",
+        "interpret_en": "What do you know? How many children are sharing the pizza?",
+        "represent_en": "Show how the pizza can be shared equally.",
+        "solve_en": "Enter the fraction received by each child.",
+        "check_en": "How does the picture show your answer?",
+        "data_table": [
+          {
+            "label_en": "Whole",
+            "value": "1 pizza"
+          },
+          {
+            "label_en": "People",
+            "value": "2 children"
+          },
+          {
+            "label_en": "Sharing",
+            "value": "equally"
+          }
+        ]
+      },
+      "answer_spec": {
+        "answer_type": "fraction",
+        "expected_numerator": 1,
+        "expected_denominator": 2,
+        "accepted_formats": [
+          "1/2",
+          "½",
+          "one half"
+        ],
+        "equivalent_decimal_policy": "Recognize 0.5 as numerically equivalent but prompt the learner to provide a fraction format.",
+        "required_unit": false
+      },
+      "hint_ids": [
+        "H_S1_FR_LANG_01",
+        "H_S1_FR_INTERP_02",
+        "H_S1_FR_STRATEGY_03",
+        "H_S1_FR_CHECK_04"
+      ],
+      "vocabulary_ids": [
+        "VOC_SHARE",
+        "VOC_EQUALLY",
+        "VOC_EACH",
+        "VOC_FRACTION",
+        "VOC_WHOLE",
+        "VOC_EQUAL_PARTS",
+        "VOC_HALF"
+      ],
+      "question_ids": [
+        "S1_MAIN"
+      ],
+      "feedback_ids": [
+        "FB_S1_CORRECT",
+        "FB_S1_EQUIVALENT_FORMAT",
+        "FB_S1_TRY_AGAIN",
+        "FB_S1_INVALID_FORMAT",
+        "FB_S1_EMPTY"
+      ],
+      "interaction_spec": {
+        "model_code": "FRACTION_MODEL",
+        "initial_state": {
+          "parts_total": 2,
+          "selected_parts": 1
+        },
+        "purpose": "Represent two equal shares and one share received by one child."
+      },
+      "evidence_map": {
+        "mathematical": [
+          "identifies two children and one whole pizza",
+          "selects two equal parts",
+          "represents one part out of two as 1/2"
+        ],
+        "language": [
+          "opens share/equally/each/fraction vocabulary"
+        ],
+        "digital": [
+          "VOCABULARY_OPENED",
+          "HINT_REQUESTED",
+          "MODEL_INTERACTION",
+          "ANSWER_SUBMITTED",
+          "FEEDBACK_VIEWED"
+        ]
+      },
+      "completion_rule": {
+        "answer_submitted": true,
+        "check_prompt_viewed": true
+      }
+    },
+    {
+      "content_id": "S2_AVERAGE_SPEED",
+      "content_version": "1.0.0",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "module_code": "SOLVE",
+      "lesson_code": "L_SDT",
+      "activity_type": "solve_speed",
+      "title_en": "The Average Speed Problem",
+      "title_vi": "Bài toán vận tốc trung bình",
+      "estimated_minutes": "8–12",
+      "content_status": "implementation_draft",
+      "objectives": {
+        "math": [
+          "Identify distance = 120 km and time = 2 hours.",
+          "Apply speed = distance ÷ time.",
+          "Calculate 60 km/h and interpret the unit."
+        ],
+        "language": [
+          "Understand car, travel, distance, time, average speed, per hour and divide."
+        ]
+      },
+      "prerequisites": [
+        "Calculate 120 ÷ 2.",
+        "Understand kilometer and hour."
+      ],
+      "problem": {
+        "en": "A car travels 120 kilometers in 2 hours. What is its average speed?",
+        "vi_support": "Một chiếc ô tô đi được 120 ki-lô-mét trong 2 giờ. Vận tốc trung bình là bao nhiêu?"
+      },
+      "learner_content": {
+        "read_en": "Read the problem. Open a word when you need help.",
+        "interpret_en": "What information do you know? What do you need to find?",
+        "strategize_en": "How can you find the distance travelled in one hour?",
+        "solve_en": "Calculate the average speed. Include the correct unit.",
+        "check_en": "What does 60 kilometers per hour mean?",
+        "data_table": [
+          {
+            "quantity_en": "Distance",
+            "value": "120 km",
+            "status": "Given",
+            "meaning_en": "How far the car travels."
+          },
+          {
+            "quantity_en": "Time",
+            "value": "2 hours",
+            "status": "Given",
+            "meaning_en": "How long the journey takes."
+          },
+          {
+            "quantity_en": "Average speed",
+            "value": "? km/h",
+            "status": "To find",
+            "meaning_en": "How many kilometers the car travels in one hour on average."
+          }
+        ]
+      },
+      "answer_spec": {
+        "answer_type": "numeric_with_unit",
+        "expected_value": 60,
+        "expected_unit": "km/h",
+        "accepted_units": [
+          "km/h",
+          "kilometers per hour",
+          "kilometres per hour"
+        ],
+        "unit_required": true,
+        "numeric_tolerance": 0
+      },
+      "hint_ids": [
+        "H_S2_AVG_LANG_01",
+        "H_S2_AVG_INTERP_02",
+        "H_S2_AVG_STRATEGY_03",
+        "H_S2_AVG_FORMULA_04",
+        "H_S2_AVG_CHECK_05"
+      ],
+      "vocabulary_ids": [
+        "VOC_CAR",
+        "VOC_TRAVEL",
+        "VOC_DISTANCE",
+        "VOC_TIME",
+        "VOC_AVERAGE_SPEED",
+        "VOC_PER_HOUR",
+        "VOC_DIVIDE",
+        "VOC_FORMULA",
+        "VOC_UNIT"
+      ],
+      "question_ids": [
+        "S2_MAIN"
+      ],
+      "feedback_ids": [
+        "FB_S2_CORRECT",
+        "FB_S2_NUM_OK_UNIT_MISSING",
+        "FB_S2_NUM_OK_UNIT_WRONG",
+        "FB_S2_TRY_AGAIN",
+        "FB_S2_INVALID"
+      ],
+      "interaction_spec": {
+        "formula": "speed = distance ÷ time",
+        "formula_symbolic": "v = s ÷ t",
+        "units": {
+          "distance": "km",
+          "time": "h",
+          "speed": "km/h"
+        }
+      },
+      "evidence_map": {
+        "mathematical": [
+          "identifies given distance and time",
+          "selects division strategy",
+          "calculates 60",
+          "includes km/h and interprets per hour"
+        ],
+        "language": [
+          "opens average speed, per hour, divide vocabulary"
+        ],
+        "digital": [
+          "VOCABULARY_OPENED",
+          "HINT_REQUESTED",
+          "ANSWER_SUBMITTED",
+          "FEEDBACK_VIEWED"
+        ]
+      },
+      "completion_rule": {
+        "answer_submitted": true,
+        "check_prompt_viewed": true
+      }
+    },
+    {
+      "content_id": "E1_EXPLAIN_FRACTION",
+      "content_version": "1.0.0",
+      "activity_code": "E1_EXPLAIN_FRACTION",
+      "module_code": "EXPLAIN",
+      "lesson_code": "L_FRACTIONS",
+      "activity_type": "explain_fraction",
+      "title_en": "Explain Your Fraction",
+      "title_vi": "Giải thích phân số của em",
+      "estimated_minutes": "5–8",
+      "content_status": "implementation_draft",
+      "objectives": {
+        "math": [
+          "Explain that one whole pizza is divided into two equal parts.",
+          "Explain that each child receives one part, or 1/2."
+        ],
+        "language": [
+          "Use whole, equal parts, each and half.",
+          "Use simple because or so structures to connect ideas."
+        ]
+      },
+      "prerequisites": [
+        "Complete or understand S1 Fraction Sharing Problem.",
+        "Recognize the words whole, equal parts and half."
+      ],
+      "learner_content": {
+        "main_prompt_en": "Explain why each child receives one-half of the pizza.",
+        "submission_instruction_en": "Write one or more sentences to explain your thinking. You can use the words and sentence starters if they help you.",
+        "vocabulary_ids": [
+          "VOC_WHOLE",
+          "VOC_EQUAL_PARTS",
+          "VOC_EACH",
+          "VOC_HALF",
+          "VOC_FRACTION"
+        ],
+        "sentence_frames": [
+          "The pizza is divided into…",
+          "Each child receives…",
+          "This represents…",
+          "I know this because…"
+        ],
+        "reasoning_prompts": [
+          "Why are the two parts equal?",
+          "How do you know each child receives one-half?"
+        ],
+        "reference_response": "The pizza is divided into two equal parts. Each child receives one part. So each child receives 1/2 of the pizza."
+      },
+      "response_spec": {
+        "mode": "text",
+        "max_characters": 600,
+        "store_raw_response": false,
+        "store_text_length": true,
+        "language_mode_options": [
+          "en",
+          "vi",
+          "mixed",
+          "unspecified"
+        ],
+        "assessment_dimensions": [
+          "mathematical_accuracy",
+          "reasoning_completeness",
+          "logical_coherence",
+          "mathematical_vocabulary",
+          "english_communication"
+        ]
+      },
+      "vocabulary_ids": [
+        "VOC_WHOLE",
+        "VOC_EQUAL_PARTS",
+        "VOC_EACH",
+        "VOC_HALF",
+        "VOC_FRACTION"
+      ],
+      "question_ids": [
+        "E1_MAIN"
+      ],
+      "hint_ids": [],
+      "feedback_ids": [
+        "FB_E1_EXPLAIN_PROMPT",
+        "FB_E1_SUBMITTED"
+      ],
+      "evidence_map": {
+        "mathematical": [
+          "states whole pizza divided into two equal parts",
+          "states one part per child and 1/2"
+        ],
+        "language": [
+          "uses fraction vocabulary and/or sentence frames",
+          "communicates the main idea in English or a supported language mode"
+        ],
+        "digital": [
+          "VOCABULARY_OPENED",
+          "EXPLANATION_SUBMITTED"
+        ]
+      },
+      "completion_rule": {
+        "response_submitted": true
+      }
+    },
+    {
+      "content_id": "E2_EXPLAIN_SPEED",
+      "content_version": "1.0.0",
+      "activity_code": "E2_EXPLAIN_SPEED",
+      "module_code": "EXPLAIN",
+      "lesson_code": "L_SDT",
+      "activity_type": "explain_speed",
+      "title_en": "Explain Your Speed Calculation",
+      "title_vi": "Giải thích cách tính vận tốc",
+      "estimated_minutes": "5–8",
+      "content_status": "implementation_draft",
+      "objectives": {
+        "math": [
+          "Identify distance = 120 km and time = 2 hours.",
+          "Explain speed = distance ÷ time and result 60 km/h.",
+          "Interpret 60 km/h as 60 kilometers in one hour on average."
+        ],
+        "language": [
+          "Use distance, time, speed, divide, because and therefore.",
+          "Use sentence frames to describe a calculation."
+        ]
+      },
+      "prerequisites": [
+        "Complete or understand S2 Average Speed Problem.",
+        "Recognize the formula speed = distance ÷ time."
+      ],
+      "learner_content": {
+        "main_prompt_en": "Explain how you found the average speed.",
+        "submission_instruction_en": "Explain your method in your own words. Use the sentence starters if they help you.",
+        "vocabulary_ids": [
+          "VOC_DISTANCE",
+          "VOC_TIME",
+          "VOC_SPEED",
+          "VOC_AVERAGE_SPEED",
+          "VOC_DIVIDE",
+          "VOC_PER_HOUR"
+        ],
+        "sentence_frames": [
+          "The distance is…",
+          "The time is…",
+          "I divide… by…",
+          "The average speed is…",
+          "I know this because…"
+        ],
+        "reasoning_prompts": [
+          "Why do you divide the distance by the time?",
+          "What does 60 kilometers per hour mean?"
+        ],
+        "reference_response": "The distance is 120 kilometers and the time is 2 hours. I divide 120 by 2. The average speed is 60 kilometers per hour. This means the car travels 60 kilometers in one hour on average."
+      },
+      "response_spec": {
+        "mode": "text",
+        "max_characters": 800,
+        "store_raw_response": false,
+        "store_text_length": true,
+        "language_mode_options": [
+          "en",
+          "vi",
+          "mixed",
+          "unspecified"
+        ],
+        "assessment_dimensions": [
+          "mathematical_accuracy",
+          "reasoning_completeness",
+          "logical_coherence",
+          "mathematical_vocabulary",
+          "english_communication"
+        ]
+      },
+      "vocabulary_ids": [
+        "VOC_DISTANCE",
+        "VOC_TIME",
+        "VOC_SPEED",
+        "VOC_AVERAGE_SPEED",
+        "VOC_DIVIDE",
+        "VOC_PER_HOUR"
+      ],
+      "question_ids": [
+        "E2_MAIN"
+      ],
+      "hint_ids": [],
+      "feedback_ids": [
+        "FB_E2_EXPLAIN_PROMPT",
+        "FB_E2_SUBMITTED"
+      ],
+      "evidence_map": {
+        "mathematical": [
+          "identifies 120 km and 2 hours",
+          "explains division 120 ÷ 2",
+          "states and interprets 60 km/h"
+        ],
+        "language": [
+          "uses distance, time, speed, divide and because/therefore"
+        ],
+        "digital": [
+          "VOCABULARY_OPENED",
+          "EXPLANATION_SUBMITTED"
+        ]
+      },
+      "completion_rule": {
+        "response_submitted": true
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "Q_D1_FR_01",
+      "activity_code": "D1_FRACTIONS",
+      "type": "fraction_input",
+      "prompt_en": "A whole is divided into 4 equal parts. One part is shaded. Which fraction is shaded?",
+      "expected": {
+        "numerator": 1,
+        "denominator": 4
+      },
+      "accepted_formats": [
+        "1/4",
+        "¼"
+      ],
+      "correct_feedback_id": "FB_D1_Q1_CORRECT",
+      "incorrect_feedback_id": "FB_D1_Q1_TRY_AGAIN"
+    },
+    {
+      "question_id": "Q_D1_FR_02",
+      "activity_code": "D1_FRACTIONS",
+      "type": "short_numeric",
+      "prompt_en": "In the fraction 3/4, which number is the denominator?",
+      "expected": {
+        "value": 4
+      },
+      "correct_feedback_id": "FB_D1_Q2_CORRECT",
+      "incorrect_feedback_id": "FB_D1_Q2_TRY_AGAIN"
+    },
+    {
+      "question_id": "Q_D1_FR_03",
+      "activity_code": "D1_FRACTIONS",
+      "type": "single_choice",
+      "prompt_en": "In the fraction 2/5, what does the numerator tell us?",
+      "options": [
+        {
+          "value": "selected_parts",
+          "label_en": "The number of selected parts"
+        },
+        {
+          "value": "equal_parts_total",
+          "label_en": "The number of equal parts in the whole"
+        }
+      ],
+      "expected": {
+        "value": "selected_parts"
+      },
+      "correct_feedback_id": "FB_D1_Q3_CORRECT",
+      "incorrect_feedback_id": "FB_D1_Q3_TRY_AGAIN"
+    },
+    {
+      "question_id": "Q_D2_SDT_01",
+      "activity_code": "D2_SDT",
+      "type": "numeric_with_unit",
+      "prompt_en": "A journey is 120 km long and takes 2 hours. What is the speed?",
+      "expected": {
+        "value": 60,
+        "unit": "km/h"
+      },
+      "correct_feedback_id": "FB_D2_Q1_CORRECT",
+      "incorrect_feedback_id": "FB_D2_Q1_TRY_AGAIN"
+    },
+    {
+      "question_id": "Q_D2_SDT_02",
+      "activity_code": "D2_SDT",
+      "type": "single_choice",
+      "prompt_en": "Which unit is suitable for speed when distance is in kilometers and time is in hours?",
+      "options": [
+        {
+          "value": "km/h",
+          "label_en": "km/h"
+        },
+        {
+          "value": "km",
+          "label_en": "km"
+        },
+        {
+          "value": "h",
+          "label_en": "h"
+        }
+      ],
+      "expected": {
+        "value": "km/h"
+      },
+      "correct_feedback_id": "FB_D2_Q2_CORRECT",
+      "incorrect_feedback_id": "FB_D2_Q2_TRY_AGAIN"
+    },
+    {
+      "question_id": "Q_D2_SDT_03",
+      "activity_code": "D2_SDT",
+      "type": "single_choice",
+      "prompt_en": "If the same distance is travelled in more time, does the average speed increase or decrease?",
+      "options": [
+        {
+          "value": "increase",
+          "label_en": "Increase"
+        },
+        {
+          "value": "decrease",
+          "label_en": "Decrease"
+        }
+      ],
+      "expected": {
+        "value": "decrease"
+      },
+      "correct_feedback_id": "FB_D2_Q3_CORRECT",
+      "incorrect_feedback_id": "FB_D2_Q3_TRY_AGAIN"
+    },
+    {
+      "question_id": "S1_MAIN",
+      "activity_code": "S1_FRACTION_SHARING",
+      "type": "fraction_input",
+      "prompt_en": "Two children share a pizza equally. What fraction of the pizza does each child receive?",
+      "expected": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "accepted_formats": [
+        "1/2",
+        "½",
+        "one half"
+      ],
+      "equivalent_decimal": "0.5",
+      "correct_feedback_id": "FB_S1_CORRECT",
+      "equivalent_feedback_id": "FB_S1_EQUIVALENT_FORMAT",
+      "incorrect_feedback_id": "FB_S1_TRY_AGAIN",
+      "invalid_feedback_id": "FB_S1_INVALID_FORMAT",
+      "empty_feedback_id": "FB_S1_EMPTY"
+    },
+    {
+      "question_id": "S2_MAIN",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "type": "numeric_with_unit",
+      "prompt_en": "A car travels 120 kilometers in 2 hours. What is its average speed?",
+      "expected": {
+        "value": 60,
+        "unit": "km/h"
+      },
+      "accepted_units": [
+        "km/h",
+        "kilometers per hour",
+        "kilometres per hour"
+      ],
+      "unit_required": true,
+      "correct_feedback_id": "FB_S2_CORRECT",
+      "unit_missing_feedback_id": "FB_S2_NUM_OK_UNIT_MISSING",
+      "unit_wrong_feedback_id": "FB_S2_NUM_OK_UNIT_WRONG",
+      "incorrect_feedback_id": "FB_S2_TRY_AGAIN",
+      "invalid_feedback_id": "FB_S2_INVALID"
+    },
+    {
+      "question_id": "E1_MAIN",
+      "activity_code": "E1_EXPLAIN_FRACTION",
+      "type": "open_explanation",
+      "prompt_en": "Explain why each child receives one-half of the pizza.",
+      "expected_key_ideas": [
+        "one whole pizza",
+        "two equal parts",
+        "one part for each child",
+        "one-half or 1/2"
+      ],
+      "automatic_scoring": false
+    },
+    {
+      "question_id": "E2_MAIN",
+      "activity_code": "E2_EXPLAIN_SPEED",
+      "type": "open_explanation",
+      "prompt_en": "Explain how you found the average speed.",
+      "expected_key_ideas": [
+        "distance is 120 km",
+        "time is 2 hours",
+        "divide 120 by 2",
+        "60 km/h",
+        "meaning of kilometers per hour"
+      ],
+      "automatic_scoring": false
+    }
+  ],
+  "hints": [
+    {
+      "hint_id": "H_S1_FR_LANG_01",
+      "activity_code": "S1_FRACTION_SHARING",
+      "support_type": "language",
+      "level": 1,
+      "label_en": "Language hint",
+      "text_en": "“Equally” means each person gets the same amount.",
+      "purpose": "Clarify vocabulary without giving the mathematical answer."
+    },
+    {
+      "hint_id": "H_S1_FR_INTERP_02",
+      "activity_code": "S1_FRACTION_SHARING",
+      "support_type": "mathematical_interpretation",
+      "level": 2,
+      "label_en": "Understand the problem",
+      "text_en": "How many people are sharing the whole pizza?",
+      "purpose": "Direct attention to the number of people."
+    },
+    {
+      "hint_id": "H_S1_FR_STRATEGY_03",
+      "activity_code": "S1_FRACTION_SHARING",
+      "support_type": "strategy",
+      "level": 3,
+      "label_en": "Think about a strategy",
+      "text_en": "If two people share one whole equally, how many equal parts are needed?",
+      "purpose": "Guide the representation without stating the fraction."
+    },
+    {
+      "hint_id": "H_S1_FR_CHECK_04",
+      "activity_code": "S1_FRACTION_SHARING",
+      "support_type": "check",
+      "level": 4,
+      "label_en": "Check your model",
+      "text_en": "Look at the whole pizza. Is it divided into two equal parts?",
+      "purpose": "Encourage the learner to verify the representation."
+    },
+    {
+      "hint_id": "H_S2_AVG_LANG_01",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "support_type": "language",
+      "level": 1,
+      "label_en": "Language hint",
+      "text_en": "“Per hour” means for each hour.",
+      "purpose": "Clarify the phrase without solving the problem."
+    },
+    {
+      "hint_id": "H_S2_AVG_INTERP_02",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "support_type": "mathematical_interpretation",
+      "level": 2,
+      "label_en": "Understand the problem",
+      "text_en": "Which quantities are given in the problem: distance, time, or speed?",
+      "purpose": "Guide identification of known and unknown quantities."
+    },
+    {
+      "hint_id": "H_S2_AVG_STRATEGY_03",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "support_type": "strategy",
+      "level": 3,
+      "label_en": "Think about a strategy",
+      "text_en": "How can you find the distance travelled in one hour?",
+      "purpose": "Guide the learner toward dividing distance by time without giving 60."
+    },
+    {
+      "hint_id": "H_S2_AVG_FORMULA_04",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "support_type": "formula",
+      "level": 4,
+      "label_en": "Formula reminder",
+      "text_en": "Speed = Distance ÷ Time.",
+      "purpose": "Display the formula as optional support."
+    },
+    {
+      "hint_id": "H_S2_AVG_CHECK_05",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "support_type": "check",
+      "level": 5,
+      "label_en": "Check your answer",
+      "text_en": "Check your calculation and make sure the unit is kilometers per hour (km/h).",
+      "purpose": "Prompt a check of calculation and unit."
+    }
+  ],
+  "feedback": [
+    {
+      "feedback_id": "FB_D1_Q1_CORRECT",
+      "activity_code": "D1_FRACTIONS",
+      "state": "correct",
+      "message_en": "Correct. One out of four equal parts is shaded, so the fraction is 1/4.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_D1_Q1_TRY_AGAIN",
+      "activity_code": "D1_FRACTIONS",
+      "state": "try_again",
+      "message_en": "Look at the number of shaded parts and the total number of equal parts.",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_D1_Q2_CORRECT",
+      "activity_code": "D1_FRACTIONS",
+      "state": "correct",
+      "message_en": "Correct. The denominator is the bottom number. It tells how many equal parts make the whole.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_D1_Q2_TRY_AGAIN",
+      "activity_code": "D1_FRACTIONS",
+      "state": "try_again",
+      "message_en": "Remember: the denominator is the bottom number in a fraction.",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_D1_Q3_CORRECT",
+      "activity_code": "D1_FRACTIONS",
+      "state": "correct",
+      "message_en": "Correct. The numerator tells how many parts are selected.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_D1_Q3_TRY_AGAIN",
+      "activity_code": "D1_FRACTIONS",
+      "state": "try_again",
+      "message_en": "Look at the top number. What does it tell you about the selected parts?",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_D2_Q1_CORRECT",
+      "activity_code": "D2_SDT",
+      "state": "correct",
+      "message_en": "Correct. 120 kilometers ÷ 2 hours = 60 kilometers per hour.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_D2_Q1_TRY_AGAIN",
+      "activity_code": "D2_SDT",
+      "state": "try_again",
+      "message_en": "Use speed = distance ÷ time. Divide 120 by 2.",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_D2_Q2_CORRECT",
+      "activity_code": "D2_SDT",
+      "state": "correct",
+      "message_en": "Correct. Kilometers per hour combines a distance unit and a time unit.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_D2_Q2_TRY_AGAIN",
+      "activity_code": "D2_SDT",
+      "state": "try_again",
+      "message_en": "Check the units for distance and time. The speed unit combines both.",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_D2_Q3_CORRECT",
+      "activity_code": "D2_SDT",
+      "state": "correct",
+      "message_en": "Correct. The same distance spread over more time means a lower average speed.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_D2_Q3_TRY_AGAIN",
+      "activity_code": "D2_SDT",
+      "state": "try_again",
+      "message_en": "Keep the distance the same. What happens when the time becomes longer?",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_S1_CORRECT",
+      "activity_code": "S1_FRACTION_SHARING",
+      "state": "correct",
+      "message_en": "Correct. The whole pizza is divided into two equal parts. Each child receives one of the two parts, so each child receives 1/2.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_S1_EQUIVALENT_FORMAT",
+      "activity_code": "S1_FRACTION_SHARING",
+      "state": "equivalent_format",
+      "message_en": "0.5 has the same value as 1/2. The question asks for a fraction. Try writing your answer as 1/2.",
+      "tone": "format_guidance"
+    },
+    {
+      "feedback_id": "FB_S1_TRY_AGAIN",
+      "activity_code": "S1_FRACTION_SHARING",
+      "state": "try_again",
+      "message_en": "Not quite. Look at the whole pizza. It is shared equally by two children. How many equal parts are there?",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_S1_INVALID_FORMAT",
+      "activity_code": "S1_FRACTION_SHARING",
+      "state": "invalid_format",
+      "message_en": "Enter your answer as a fraction, for example 1/2.",
+      "tone": "format_guidance"
+    },
+    {
+      "feedback_id": "FB_S1_EMPTY",
+      "activity_code": "S1_FRACTION_SHARING",
+      "state": "empty",
+      "message_en": "Type a fraction in the answer box before submitting.",
+      "tone": "format_guidance"
+    },
+    {
+      "feedback_id": "FB_S2_CORRECT",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "state": "correct",
+      "message_en": "Correct. 120 kilometers ÷ 2 hours = 60 kilometers per hour. The average speed is 60 km/h.",
+      "tone": "specific_positive"
+    },
+    {
+      "feedback_id": "FB_S2_NUM_OK_UNIT_MISSING",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "state": "unit_missing",
+      "message_en": "Your number is correct. Add the unit: kilometers per hour (km/h).",
+      "tone": "format_guidance"
+    },
+    {
+      "feedback_id": "FB_S2_NUM_OK_UNIT_WRONG",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "state": "unit_wrong",
+      "message_en": "Your number is correct. Check the unit. Speed is measured in distance per unit of time, so use km/h.",
+      "tone": "format_guidance"
+    },
+    {
+      "feedback_id": "FB_S2_TRY_AGAIN",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "state": "try_again",
+      "message_en": "Not quite. Use speed = distance ÷ time. Divide 120 kilometers by 2 hours.",
+      "tone": "neutral_guidance"
+    },
+    {
+      "feedback_id": "FB_S2_INVALID",
+      "activity_code": "S2_AVERAGE_SPEED",
+      "state": "invalid",
+      "message_en": "Enter a number and check that your answer includes the correct speed unit.",
+      "tone": "format_guidance"
+    },
+    {
+      "feedback_id": "FB_E1_EXPLAIN_PROMPT",
+      "activity_code": "E1_EXPLAIN_FRACTION",
+      "state": "prompt",
+      "message_en": "You have shared your idea. Can you add why the two parts are equal?",
+      "tone": "reflection_prompt"
+    },
+    {
+      "feedback_id": "FB_E1_SUBMITTED",
+      "activity_code": "E1_EXPLAIN_FRACTION",
+      "state": "submitted",
+      "message_en": "Your explanation has been recorded for this activity. Review whether you explained the whole, the equal parts and each child's share.",
+      "tone": "submission_confirmation"
+    },
+    {
+      "feedback_id": "FB_E2_EXPLAIN_PROMPT",
+      "activity_code": "E2_EXPLAIN_SPEED",
+      "state": "prompt",
+      "message_en": "Can you explain why you divided the distance by the time?",
+      "tone": "reflection_prompt"
+    },
+    {
+      "feedback_id": "FB_E2_SUBMITTED",
+      "activity_code": "E2_EXPLAIN_SPEED",
+      "state": "submitted",
+      "message_en": "Your explanation has been recorded for this activity. Review whether you included the quantities, calculation, unit and meaning of the result.",
+      "tone": "submission_confirmation"
+    }
+  ]
+}
