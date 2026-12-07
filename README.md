@@ -22,6 +22,12 @@ npm run preview
 
 Bản build tĩnh nằm ở dist. Hosting cần đưa các đường dẫn ứng dụng về index.html. Cấu hình Vercel đã dùng SPA rewrite.
 
+## GitHub Pages
+
+Trong Settings → Pages, chọn GitHub Actions làm nguồn xuất bản. Workflow Publish MathLuma to GitHub Pages chạy khi có thay đổi trên main, kiểm thử rồi xuất bản thư mục dist. Workflow lấy đường dẫn gốc từ cấu hình Pages và dùng định tuyến hash để trang đăng nhập, trang học và tiến trình vẫn mở được sau khi tải lại.
+
+Trang MathLuma nằm tại https://namnguyen2107n.github.io/Math-Luma/. Để dùng tài khoản thật trên Pages, cấu hình VITE_SUPABASE_URL, VITE_SUPABASE_PUBLIC_KEY và tùy chọn VITE_REMOTE_PERSISTENCE trong Variables của repo rồi chạy lại workflow.
+
 ## Dữ liệu
 
 - MathLuma_Content_Database_v1.0.0.json là nguồn nội dung duy nhất. src/content.ts xác thực kiểu và liên kết khi tải.

@@ -236,7 +236,7 @@ function App() {
     window.scrollTo(0, 0);
     main.current?.focus({ preventScroll: true });
   }, [pathname]);
-  return <><a className="skip-link" href="#main">Skip to content</a><Header/>
+  return <><a className="skip-link" href="#main" onClick={event => { event.preventDefault(); main.current?.scrollIntoView(); main.current?.focus(); }}>Skip to content</a><Header/>
     <main ref={main} id="main" tabIndex={-1}>
       <Routes>
         <Route path="/" element={<Home/>}/>
