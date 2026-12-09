@@ -35,11 +35,11 @@ function polygon(points: [number, number][]) {
 
 function fractionModel() {
   const model = new THREE.Group();
-  const crust = enamel('#e3a45f', .43);
-  const rim = enamel('#ffd493', .4);
-  const tint = enamel('#f5bc67', .43);
-  const gold = enamel('#ffd778', .41);
-  const mint = enamel('#9ed8b8', .34);
+  const crust = enamel('#c689a2', .43);
+  const rim = enamel('#e0b2c5', .4);
+  const tint = enamel('#ce9ab0', .43);
+  const gold = enamel('#d2a2b6', .41);
+  const mint = enamel('#bda2d2', .34);
   const base = mesh(new THREE.CylinderGeometry(1.81, 1.73, .30, 100), crust, 0, -.16);
   const edge = mesh(new THREE.TorusGeometry(1.68, .137, 18, 100), rim, 0, -.015);
   const lowerEdge = mesh(new THREE.TorusGeometry(1.71, .055, 12, 100), tint, 0, -.245);
@@ -73,12 +73,12 @@ function fractionModel() {
   }
   model.add(new THREE.LineSegments(
     new THREE.BufferGeometry().setFromPoints(stripes),
-    new THREE.LineBasicMaterial({ color: '#bd7e43', transparent: true, opacity: .59 }),
+    new THREE.LineBasicMaterial({ color: '#b15c7f', transparent: true, opacity: .59 }),
   ));
 
   const toppings = [
-    [.51, -.86, .11, '#f59955'], [1.05, -.34, .127, '#e88549'], [.55, .49, .105, '#f39359'],
-    [.97, .64, .091, '#ec8d53'], [-.84, -.61, .095, '#f9edb3'], [-1.04, .17, .072, '#f5e4a3'],
+    [.51, -.86, .11, '#c98ea6'], [1.05, -.34, .127, '#c17d99'], [.55, .49, .105, '#c98fa8'],
+    [.97, .64, .091, '#c587a1'], [-.84, -.61, .095, '#e7c5d3'], [-1.04, .17, .072, '#e1b7c8'],
   ] as const;
   for (const [x, z, size, color] of toppings) {
     const dot = mesh(new THREE.SphereGeometry(1, 20, 12), enamel(color), x, .272, z);
@@ -92,18 +92,18 @@ function fractionModel() {
     new THREE.Vector3(-.96, .268, -.86),
   ]);
   model.add(mesh(new THREE.TubeGeometry(glint, 22, .023, 8, false),
-    new THREE.MeshBasicMaterial({ color: '#fff9d5', transparent: true, opacity: .72 })));
+    new THREE.MeshBasicMaterial({ color: '#f3e1e9', transparent: true, opacity: .72 })));
   model.rotation.y = -.36;
   return model;
 }
 
 function carModel() {
   const car = new THREE.Group();
-  const yellow = enamel('#f9bb4f', .3);
-  const pale = enamel('#ffe19b', .32);
-  const tire = enamel('#314853', .74);
-  const glass = new THREE.MeshPhysicalMaterial({ color: '#88c1d1', metalness: .08, roughness: .24, clearcoat: .6 });
-  const trim = enamel('#e6f1e8', .33);
+  const yellow = enamel('#c88da5', .3);
+  const pale = enamel('#e2b8ca', .32);
+  const tire = enamel('#65386b', .74);
+  const glass = new THREE.MeshPhysicalMaterial({ color: '#c898ce', metalness: .08, roughness: .24, clearcoat: .6 });
+  const trim = enamel('#ede3f4', .33);
 
   car.add(roundedBox(2.45, .49, 1.19, .16, yellow, 0, .04));
   car.add(roundedBox(2.36, .12, 1.21, .054, pale, 0, .226));
@@ -130,7 +130,7 @@ function carModel() {
     for (const z of [-.582, .582]) {
       const wheel = new THREE.Group();
       wheel.position.set(x, -.165, z);
-      for (const [geometry, material] of [[tires, tire], [hubs, trim], [bolt, enamel('#78a3a8')]] as const) {
+      for (const [geometry, material] of [[tires, tire], [hubs, trim], [bolt, enamel('#9b72bb')]] as const) {
         const piece = mesh(geometry, material);
         piece.rotation.x = Math.PI / 2;
         wheel.add(piece);
@@ -140,7 +140,7 @@ function carModel() {
   }
 
   for (const z of [-.376, .376]) {
-    car.add(roundedBox(.086, .14, .23, .034, enamel('#fff5bb'), 1.205, .093, z));
+    car.add(roundedBox(.086, .14, .23, .034, enamel('#ebcfdb'), 1.205, .093, z));
     car.add(roundedBox(.065, .1, .15, .03, enamel('#fa836b'), -1.211, .073, z));
   }
   car.add(roundedBox(.123, .107, .9, .048, trim, 1.195, -.092));
@@ -155,16 +155,16 @@ function carModel() {
 function speedScene() {
   const scene = new THREE.Group();
   const road = new THREE.Group();
-  const surface = enamel('#5b8194', .78);
-  const edge = enamel('#7fb3ba', .57);
+  const surface = enamel('#8e4596', .78);
+  const edge = enamel('#a783c3', .57);
   road.add(roundedBox(4.53, .206, 1.88, .104, edge, 0, -.52));
   road.add(roundedBox(4.49, .105, 1.78, .05, surface, 0, -.429));
-  const stripe = enamel('#fff6d3');
+  const stripe = enamel('#f2e0e7');
   for (let x = -1.85; x <= 1.86; x += .47) {
     road.add(roundedBox(.247, .012, .055, .005, stripe, x, -.371, .05));
   }
   for (const x of [-2.08, 2.08]) {
-    const marker = mesh(new THREE.CylinderGeometry(.112, .112, .03, 24), enamel('#ffe09a'), x, -.361, -.62);
+    const marker = mesh(new THREE.CylinderGeometry(.112, .112, .03, 24), enamel('#e2b7c9'), x, -.361, -.62);
     road.add(marker);
   }
   const car = carModel();
@@ -188,7 +188,7 @@ function spark(radius: number, color: string, x: number, y: number, z: number) {
 
 function floorShadow(isFraction: boolean) {
   const material = new THREE.ShaderMaterial({
-    uniforms: { tint: { value: new THREE.Color(isFraction ? '#406f5a' : '#3f657f') } },
+    uniforms: { tint: { value: new THREE.Color(isFraction ? '#6b4787' : '#8e4596') } },
     vertexShader: 'varying vec2 positionUV; void main() { positionUV = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
     fragmentShader: [
       'uniform vec3 tint;',
@@ -227,16 +227,16 @@ export function mountHeroScene(host: HTMLElement, input: HTMLElement, topic: Her
   const model = fraction ? fractionModel() : speedScene();
   scene.add(model, floorShadow(fraction));
   const stars = [
-    spark(.19, '#fff1b1', -1.99, .41, -.61),
-    spark(.234, '#ffe092', 1.82, 1.10, -.74),
-    spark(.125, '#fff5c4', 1.92, -.14, .86),
+    spark(.19, '#e8c8d5', -1.99, .41, -.61),
+    spark(.234, '#dfb2c5', 1.82, 1.10, -.74),
+    spark(.125, '#eed5df', 1.92, -.14, .86),
   ];
   scene.add(...stars);
 
-  scene.add(new THREE.HemisphereLight('#fffaf0', '#adb9b4', 2.0));
-  const key = new THREE.DirectionalLight('#fff1db', 2.55);
+  scene.add(new THREE.HemisphereLight('#faf5f7', '#bda1d2', 2.0));
+  const key = new THREE.DirectionalLight('#f5e5ec', 2.55);
   key.position.set(-3.5, 7, 4);
-  const fill = new THREE.DirectionalLight(fraction ? '#b7f6df' : '#c9efff', 1.62);
+  const fill = new THREE.DirectionalLight(fraction ? '#d9c5e8' : '#edd9ef', 1.62);
   fill.position.set(2.7, 3, -3.6);
   scene.add(key, fill);
 

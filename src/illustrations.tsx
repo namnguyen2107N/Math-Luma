@@ -30,9 +30,9 @@ export function Icon({ name, size = 24 }: { name: string; size?: number }) {
 
 export function BrandMark() {
   return <svg className="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
-    <rect width="44" height="44" rx="15" fill="#FFE49D"/>
-    <path d="M22 5.5c1.8 10.1 6.4 14.7 16.5 16.5-10.1 1.8-14.7 6.4-16.5 16.5C20.2 28.4 15.6 23.8 5.5 22 15.6 20.2 20.2 15.6 22 5.5Z" fill="#fff6d5" stroke="#a36733" strokeWidth="1.45" strokeLinejoin="round"/>
-    <path d="M19 21v1m6-1v1m-5 3q2 2 4 0" stroke="#283b49" strokeWidth="1.55" strokeLinecap="round" fill="none"/>
+    <rect width="44" height="44" rx="15" fill="#e3b9cb"/>
+    <path d="M22 5.5c1.8 10.1 6.4 14.7 16.5 16.5-10.1 1.8-14.7 6.4-16.5 16.5C20.2 28.4 15.6 23.8 5.5 22 15.6 20.2 20.2 15.6 22 5.5Z" fill="#f3e1e9" stroke="#964567" strokeWidth="1.45" strokeLinejoin="round"/>
+    <path d="M19 21v1m6-1v1m-5 3q2 2 4 0" stroke="#5a325e" strokeWidth="1.55" strokeLinecap="round" fill="none"/>
   </svg>;
 }
 
@@ -53,50 +53,50 @@ export function FractionDiagram({ parts, selected, hero = false }: { parts: numb
   return <svg className="math-diagram fraction-diagram" viewBox={hero ? '0 0 520 382' : '101 28 322 307'} role="img" aria-label={selected + (selected === 1 ? ' shaded part out of ' : ' shaded parts out of ') + parts + ' equal parts'}>
     <defs>
       <linearGradient id={id+'slice'} x1="0" y1="0" x2="0.9" y2="1">
-        <stop stopColor="#fff0a8"/><stop offset="1" stopColor="#ffcb72"/>
+        <stop stopColor="#e6c1d0"/><stop offset="1" stopColor="#d2a2b6"/>
       </linearGradient>
       <linearGradient id={id+'plain'} x1="0" y1="0" x2="1" y2="1">
-        <stop stopColor="#ecfbef"/><stop offset="1" stopColor="#a6dcbd"/>
+        <stop stopColor="#f4f0f7"/><stop offset="1" stopColor="#bda2d2"/>
       </linearGradient>
       <pattern id={id+'pattern'} width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-34)">
-        <path d="M0 0v12" stroke="#b87536" strokeOpacity=".38" strokeWidth="2"/>
+        <path d="M0 0v12" stroke="#964567" strokeOpacity=".38" strokeWidth="2"/>
       </pattern>
     </defs>
     {hero && <>
-      <path d="M29 254C57 300 157 327 262 322c137-7 216-42 228-85M46 112c34-49 105-83 220-84 115-1 201 25 231 68" fill="none" stroke="#68aa91" strokeOpacity=".63" strokeDasharray="5 8" strokeWidth="1.6"/>
-      <path d="M90 165c25-65 80-102 144-119m111 239c38-9 69-30 88-57" fill="none" stroke="#fff9e6" strokeWidth="2.2" strokeLinecap="round"/>
-      <Spark x={106} y={109} r={18} fill="#fff8d8"/><Spark x={419} y={99} r={19} fill="#ffdc83"/>
-      <Spark x={433} y={288} r={16} fill="#fff8d8"/><Spark x={109} y={301} r={9} fill="#70b795"/>
-      <circle cx="63" cy="213" r="4" fill="#6bb29a"/><circle cx="453" cy="154" r="4" fill="#6bb29a"/><circle cx="346" cy="31" r="4" fill="#fff8d8"/>
+      <path d="M29 254C57 300 157 327 262 322c137-7 216-42 228-85M46 112c34-49 105-83 220-84 115-1 201 25 231 68" fill="none" stroke="#9568b6" strokeOpacity=".63" strokeDasharray="5 8" strokeWidth="1.6"/>
+      <path d="M90 165c25-65 80-102 144-119m111 239c38-9 69-30 88-57" fill="none" stroke="#f6eff2" strokeWidth="2.2" strokeLinecap="round"/>
+      <Spark x={106} y={109} r={18} fill="#f4e3ea"/><Spark x={419} y={99} r={19} fill="#d2a2b6"/>
+      <Spark x={433} y={288} r={16} fill="#f4e3ea"/><Spark x={109} y={301} r={9} fill="#9f76bd"/>
+      <circle cx="63" cy="213" r="4" fill="#9a70ba"/><circle cx="453" cy="154" r="4" fill="#9a70ba"/><circle cx="346" cy="31" r="4" fill="#f4e3ea"/>
     </>}
-    <ellipse cx="264" cy="301" rx="112" ry="18" fill="#407258" opacity=".15"/>
-    <circle cx={cx} cy={cy+15} r="122" fill="#cd8d50" stroke="#9e6937" strokeWidth="2"/>
-    <circle cx={cx} cy={cy+10} r="121" fill="#e2a869"/>
-    <circle cx={cx} cy={cy} r="122" fill="#ffd996" stroke="#a86e35" strokeWidth="2"/>
-    <circle cx={cx} cy={cy} r="116" fill="#ffe9b9" stroke="#f5be76" strokeWidth="2"/>
+    <ellipse cx="264" cy="301" rx="112" ry="18" fill="#6d4889" opacity=".15"/>
+    <circle cx={cx} cy={cy+15} r="122" fill="#ba708f" stroke="#964567" strokeWidth="2"/>
+    <circle cx={cx} cy={cy+10} r="121" fill="#c98fa7"/>
+    <circle cx={cx} cy={cy} r="122" fill="#e1b4c7" stroke="#964567" strokeWidth="2"/>
+    <circle cx={cx} cy={cy} r="116" fill="#ebcdda" stroke="#d2a2b6" strokeWidth="2"/>
     {Array.from({ length: parts }, (_, i) => {
       const begin = angle + i * 2 * Math.PI / parts;
       const end = angle + (i + 1) * 2 * Math.PI / parts;
       const path = ['M', cx, cy, 'L', point(cx, cy, radius, begin), 'A', radius, radius, 0, 0, 1, point(cx, cy, radius, end), 'Z'].join(' ');
       return <g key={i}>
-        <path d={path} fill={i < selected ? 'url(#'+id+'slice)' : 'url(#'+id+'plain)'} stroke="#48725b" strokeWidth="1.8" strokeLinejoin="round"/>
+        <path d={path} fill={i < selected ? 'url(#'+id+'slice)' : 'url(#'+id+'plain)'} stroke="#724494" strokeWidth="1.8" strokeLinejoin="round"/>
         {i < selected && <path d={path} fill={'url(#'+id+'pattern)'}/>}
       </g>;
     })}
     {hero && <>
-      <circle cx="304" cy="125" r="9" fill="#e19350" opacity=".8"/><circle cx="333" cy="199" r="11" fill="#e19350" opacity=".8"/>
-      <circle cx="296" cy="222" r="7" fill="#e19350" opacity=".8"/>
-      <circle cx="207" cy="142" r="8" fill="#fff2b4"/><circle cx="194" cy="191" r="6" fill="#fff2b4"/>
+      <circle cx="304" cy="125" r="9" fill="#c17d99" opacity=".8"/><circle cx="333" cy="199" r="11" fill="#c17d99" opacity=".8"/>
+      <circle cx="296" cy="222" r="7" fill="#c17d99" opacity=".8"/>
+      <circle cx="207" cy="142" r="8" fill="#e9cad7"/><circle cx="194" cy="191" r="6" fill="#e9cad7"/>
       <path d="M208 105q14-12 35-17m68 153q-13 10-31 12" fill="none" stroke="white" strokeOpacity=".72" strokeWidth="3.5" strokeLinecap="round"/>
       <g transform="translate(78 235) rotate(-9)">
-        <rect x="0" y="6" width="104" height="85" rx="20" fill="#66a888" opacity=".25"/>
-        <rect width="104" height="85" rx="20" fill="#fffdf0" stroke="#3d826d" strokeWidth="1.6"/>
-        <text x="52" y="55" textAnchor="middle" fill="#254c44" fontWeight="800" fontSize="43">½</text>
+        <rect x="0" y="6" width="104" height="85" rx="20" fill="#9366b5" opacity=".25"/>
+        <rect width="104" height="85" rx="20" fill="#faf5f7" stroke="#734596" strokeWidth="1.6"/>
+        <text x="52" y="55" textAnchor="middle" fill="#4b325e" fontWeight="800" fontSize="43">½</text>
       </g>
       <g transform="translate(370 207) rotate(8)">
-        <rect x="0" y="4" width="104" height="34" rx="17" fill="#4b8c73" opacity=".22"/>
-        <rect width="104" height="34" rx="17" fill="#fff1c9"/>
-        <text x="52" y="22" fontWeight="700" fontSize="13.5" textAnchor="middle" fill="#395549">Equal parts</text>
+        <rect x="0" y="4" width="104" height="34" rx="17" fill="#734596" opacity=".22"/>
+        <rect width="104" height="34" rx="17" fill="#efd9e2"/>
+        <text x="52" y="22" fontWeight="700" fontSize="13.5" textAnchor="middle" fill="#5a3c71">Equal parts</text>
       </g>
     </>}
   </svg>;
@@ -107,30 +107,30 @@ export function JourneyDiagram({ distance, hours, hero = false, showSpeed = true
   const marks = Array.from({ length: hours + 1 }, (_, index) => ({ x: 72 + 366 * index / hours, index }))
     .filter(mark => showSpeed || mark.index === 0 || mark.index === hours);
   return <svg className="math-diagram" viewBox={hero ? '0 0 520 382' : '12 85 484 225'} role="img" aria-label={distance + ' kilometers in ' + hours + ' hours' + (showSpeed ? ', ' + distance / hours + ' kilometers per hour' : '')}>
-    <defs><linearGradient id={id+'car'} x1="0" y1="0" x2="0" y2="1"><stop stopColor="#fff1a4"/><stop offset="1" stopColor="#ffc66e"/></linearGradient></defs>
+    <defs><linearGradient id={id+'car'} x1="0" y1="0" x2="0" y2="1"><stop stopColor="#e5bece"/><stop offset="1" stopColor="#d2a2b6"/></linearGradient></defs>
     {hero && <>
-      <Spark x={100} y={106} r={24} fill="#fff7dd"/><Spark x={421} y={110} r={18} fill="#ffda83"/><Spark x={414} y={294} r={20} fill="#fff8dc"/>
-      <path d="M39 218 Q72 187 117 195 M385 225 q58 19 104-18" stroke="#81b6d2" strokeWidth="2" strokeDasharray="5 8" fill="none"/>
+      <Spark x={100} y={106} r={24} fill="#f5e7ed"/><Spark x={421} y={110} r={18} fill="#d2a2b6"/><Spark x={414} y={294} r={20} fill="#f5e6ec"/>
+      <path d="M39 218 Q72 187 117 195 M385 225 q58 19 104-18" stroke="#c694cc" strokeWidth="2" strokeDasharray="5 8" fill="none"/>
     </>}
-    <ellipse cx="253" cy="248" rx="199" ry="22" fill="#78abc4" opacity=".17"/>
-    <path d="M72 215h366" stroke="#537891" strokeWidth="25" strokeLinecap="round"/>
-    <path d="M72 215h366" stroke="#eff8fa" strokeWidth="2" strokeDasharray="8 9" strokeLinecap="round"/>
+    <ellipse cx="253" cy="248" rx="199" ry="22" fill="#be85c4" opacity=".17"/>
+    <path d="M72 215h366" stroke="#8e4596" strokeWidth="25" strokeLinecap="round"/>
+    <path d="M72 215h366" stroke="#f7f1f8" strokeWidth="2" strokeDasharray="8 9" strokeLinecap="round"/>
     <g transform="translate(211 143)">
-      <path d="M1 45c0-16 12-22 23-23L35 8c3-4 9-6 15-6h24c7 0 11 2 15 8l11 16 8 4c6 3 9 7 9 16v9H1Z" fill={'url(#'+id+'car)'} stroke="#8f693e" strokeWidth="2" strokeLinejoin="round"/>
-      <path d="m32 25 10-13c2-2 5-3 9-3h11v16Zm37 0V9h6c3 0 6 1 8 4l8 12Z" fill="#e9fbfa" stroke="#6f8f8c" strokeWidth="1.6"/>
-      <circle cx="24" cy="54" r="11" fill="#395669"/><circle cx="92" cy="54" r="11" fill="#395669"/>
-      <circle cx="24" cy="54" r="4" fill="#d7efe9"/><circle cx="92" cy="54" r="4" fill="#d7efe9"/>
-      <path d="M107 37h6m-46-4h8" stroke="#fff4d1" strokeWidth="3" strokeLinecap="round"/>
+      <path d="M1 45c0-16 12-22 23-23L35 8c3-4 9-6 15-6h24c7 0 11 2 15 8l11 16 8 4c6 3 9 7 9 16v9H1Z" fill={'url(#'+id+'car)'} stroke="#964567" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="m32 25 10-13c2-2 5-3 9-3h11v16Zm37 0V9h6c3 0 6 1 8 4l8 12Z" fill="#f3eef6" stroke="#8b5bb0" strokeWidth="1.6"/>
+      <circle cx="24" cy="54" r="11" fill="#78427e"/><circle cx="92" cy="54" r="11" fill="#78427e"/>
+      <circle cx="24" cy="54" r="4" fill="#e5d7ef"/><circle cx="92" cy="54" r="4" fill="#e5d7ef"/>
+      <path d="M107 37h6m-46-4h8" stroke="#f2dee6" strokeWidth="3" strokeLinecap="round"/>
     </g>
     {marks.map(mark => <g key={mark.index}>
-      <circle cx={mark.x} cy="215" r="6" fill="#fff5d6" stroke="#314b65" strokeWidth="2"/>
-      <text x={mark.x} y="250" textAnchor="middle" fill="#284258" fontWeight="750" fontSize="14">{distance / hours * mark.index} km</text>
-      <text x={mark.x} y="269" textAnchor="middle" fill="#465f73" fontSize="12">{mark.index} h</text>
+      <circle cx={mark.x} cy="215" r="6" fill="#f3e2e9" stroke="#713e76" strokeWidth="2"/>
+      <text x={mark.x} y="250" textAnchor="middle" fill="#633768" fontWeight="750" fontSize="14">{distance / hours * mark.index} km</text>
+      <text x={mark.x} y="269" textAnchor="middle" fill="#8c4494" fontSize="12">{mark.index} h</text>
     </g>)}
     {hero && showSpeed && <g transform="translate(63 76) rotate(-7)">
-      <rect y="4" width="111" height="43" rx="16" fill="#5c819e" opacity=".2"/>
-      <rect width="111" height="43" rx="16" fill="#fff5cf"/>
-      <text x="55.5" y="27" textAnchor="middle" fill="#2e5066" fontSize="16" fontWeight="800">{distance / hours} km/h</text>
+      <rect y="4" width="111" height="43" rx="16" fill="#a658af" opacity=".2"/>
+      <rect width="111" height="43" rx="16" fill="#f1dde5"/>
+      <text x="55.5" y="27" textAnchor="middle" fill="#6f3e75" fontSize="16" fontWeight="800">{distance / hours} km/h</text>
     </g>}
   </svg>;
 }
